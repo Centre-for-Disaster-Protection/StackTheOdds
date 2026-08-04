@@ -381,7 +381,7 @@
     const AVG_LEADERBOARD=[
       ["Olivia Miller",3.1],
       ["Adam McVie",2.8],
-      ["Amar",1.8]
+      ["Justin Hadad",2.2]
     ];
     const AVG_ROUNDS=5;
     const GROUND=34, STEP=27;
@@ -660,7 +660,7 @@
       const foot=el("scFoot"),isHigh=num>lowest||(mineAvg!=null&&mineAvg>avgLowest);
       foot.classList.toggle("highscore",isHigh);
       foot.textContent=isHigh
-        ?"Leaderboard score! Send your scorecard to the Centre for Disaster Protection on LinkedIn to claim your place."
+        ?"Leaderboard score! Send your scorecard to the Centre for Disaster Protection on LinkedIn to claim your place. (If you would like to go for the 5-round average again simply refresh your browser!)"
         :FOOT_DEFAULT;
 
       el("turnEnd").hidden=false;
